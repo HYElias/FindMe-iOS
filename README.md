@@ -9,6 +9,22 @@ SwiftUI · SwiftData · iOS 17+ · Xcode 15.2 기반 프로젝트
 
 물건을 어디에 두었는지 기억나지 않을 때, FindMe는 마지막 사용 장소와 행동을 단계적으로 질문하고 탐색 후보를 정리합니다. 확인한 장소를 체크하고 발견 결과를 기록하여 다음 탐색에 참고할 수 있습니다. 물건을 사전에 등록하지 않아도 탐색을 시작할 수 있습니다.
 
+## 앱 시연 영상
+
+[▶ FindMe 플레이 영상 보기 (MP4)](docs/demo/FindMe-demo.mp4)
+
+> GitHub에서 영상을 열거나 다운로드해서 전체 탐색 흐름을 확인할 수 있습니다.
+
+## 실제 앱 화면
+
+| 홈 화면 | 상황별 맞춤 질문 | 추천 장소 |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/01-home.png" width="250" alt="FindMe 홈 화면"> | <img src="docs/screenshots/02-interview.png" width="250" alt="상황별 맞춤 질문 화면"> | <img src="docs/screenshots/03-recommendations.png" width="250" alt="장소 추천 화면"> |
+| **추가 탐색** | **물건 등록** | **내 물건 목록** |
+| <img src="docs/screenshots/04-retry-search.png" width="250" alt="추가 탐색 및 재추천 화면"> | <img src="docs/screenshots/05-saved-item-form.png" width="250" alt="물건 등록 화면"> | <img src="docs/screenshots/06-saved-items.png" width="250" alt="등록된 물건 목록 화면"> |
+| **탐색 기록** | **통계** | **예방 알림** |
+| <img src="docs/screenshots/07-history.png" width="250" alt="탐색 기록 화면"> | <img src="docs/screenshots/08-statistics.png" width="250" alt="통계 화면"> | <img src="docs/screenshots/09-reminders.png" width="250" alt="예방 알림 설정 화면"> |
+
 ## 주요 기능
 
 | 기능 | 설명 |
@@ -62,7 +78,9 @@ FindMe/
 │   ├── Services/             # 질문·추천·재추천·알림 로직
 │   └── Views/                # 홈, 인터뷰, 탐색, 기록, 통계 등 화면
 ├── docs/
-│   └── FindMe_2_5_사용설명서.pdf
+│   ├── FindMe_2_5_사용설명서.pdf
+│   ├── demo/FindMe-demo.mp4
+│   └── screenshots/             # 실제 앱 화면 9장
 ├── .gitignore
 └── README.md
 ```
@@ -83,7 +101,7 @@ FindMe/
 - 추천 점수는 확률이나 실시간 위치 측정값이 아닌 **탐색 우선순위**입니다.
 - 규칙 기반 인터뷰를 사용하며 **생성형 AI API는 포함하지 않습니다**.
 - 프로젝트 소스 구성과 기본 로직은 점검했으나, 이 배포본의 **실제 Xcode 빌드·시뮬레이터 실행 성공을 보증하지 않습니다**.
-- 화면 녹화, 시뮬레이터 캡처 등 실제 시연 자료가 있다면 개인 정보가 표시되지 않도록 확인한 후 `docs/screenshots/` 등에 추가할 수 있습니다.
+- `docs/screenshots/`와 `docs/demo/`에 실제 시연 자료를 수록했습니다. 개인정보 노출 여부는 공개 전 별도 검토가 필요합니다.
 
 ## 향후 개선
 
