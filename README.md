@@ -25,12 +25,6 @@ SwiftUI · SwiftData · iOS 17+ · Xcode 15.2 기반 프로젝트
 | **탐색 기록** | **통계** | **예방 알림** |
 | <img src="docs/screenshots/07-history.png" width="250" alt="탐색 기록 화면"> | <img src="docs/screenshots/08-statistics.png" width="250" alt="통계 화면"> | <img src="docs/screenshots/09-reminders.png" width="250" alt="예방 알림 설정 화면"> |
 
-## 발표 자료 및 발표 대본
-
-- [3~5분 발표 대본 (약 4분, 6장 슬라이드별 설명)](docs/FindMe_발표대본.md)
-- [앱 사용 설명서 (PDF)](docs/FindMe_2_5_사용설명서.pdf)
-- 발표 슬라이드 원본 `FindMe_발표자료.pptx`는 추후 `docs/presentation/`에 업로드할 수 있습니다.
-
 ## 주요 기능
 
 | 기능 | 설명 |
