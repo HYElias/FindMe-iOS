@@ -1,0 +1,310 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = { };
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1B2C3D4E5F60718293A4B5C /* AdaptiveQuestionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5D /* AdaptiveQuestionEngine.swift */; };
+		DEDC7191136E5F458FCDB839 /* FindMeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 256962E26F5A5BB5884A76A8 /* FindMeApp.swift */; };
+		CCFFFC7421195695A3BDA1A1 /* SearchRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BD344BD15C459EFB915617C /* SearchRecord.swift */; };
+		EA35A43A47125114A0FC02F7 /* RecommendationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5025155C0DB45623BE7446DE /* RecommendationEngine.swift */; };
+		8939AB54EB285DC4B862065F /* CandidateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C797F7AA41F570CBE77A960 /* CandidateView.swift */; };
+		A289E06862815DDD88CF3C33 /* FoundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B349D39ECE225FC0A467CB6C /* FoundView.swift */; };
+		215E20DA6E8F570796A40D8C /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5643AA3F02E05D1AA976BD83 /* HistoryView.swift */; };
+		4056297624FF50399CE4D3DE /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB02EFDFAC2559E840B84E0 /* HomeView.swift */; };
+		15DFA3D0FCC3514A85207A11 /* InterviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82011846CE285FA18C37259F /* InterviewView.swift */; };
+		3CE1176C3DD057C9B132CF48 /* PatternView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D153CFC207A05C3B86B80C0F /* PatternView.swift */; };
+		BC08C227A78A5125AD8F355E /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D9EC033F4CA5135BB05600F /* RootView.swift */; };
+		D21278BB9DF05928824D6A1F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56548A08D3AC5B199EFF13E7 /* SettingsView.swift */; };
+		B6BEB445C658313754F47FE5 /* SavedItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A9C9F1E78FE0D5FB82F530E /* SavedItem.swift */; };
+		4B14DFD430B5490B94B215FB /* RetryEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5B3809744BC3DABDBAF9148 /* RetryEngine.swift */; };
+		0B6F5506447F57A6BEEC4570 /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121941CB7D9C3F8B67D83EC2 /* ReminderService.swift */; };
+		A5DFD77990F5B3A29224FCE3 /* SavedItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0FF589CE35D60538D634D1F /* SavedItemsView.swift */; };
+		31533300596FA4BE7809E5C1 /* ReminderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08E9BA8EE8A776438B60C226 /* ReminderView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1B2C3D4E5F60718293A4B5D /* AdaptiveQuestionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveQuestionEngine.swift; sourceTree = "<group>"; };
+		B0269E47A7EE5B90830137EC /* FindMe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FindMe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		256962E26F5A5BB5884A76A8 /* FindMeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FindMeApp.swift; sourceTree = "<group>"; };
+		6BD344BD15C459EFB915617C /* SearchRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchRecord.swift; sourceTree = "<group>"; };
+		5025155C0DB45623BE7446DE /* RecommendationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationEngine.swift; sourceTree = "<group>"; };
+		6C797F7AA41F570CBE77A960 /* CandidateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CandidateView.swift; sourceTree = "<group>"; };
+		B349D39ECE225FC0A467CB6C /* FoundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoundView.swift; sourceTree = "<group>"; };
+		5643AA3F02E05D1AA976BD83 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		5BB02EFDFAC2559E840B84E0 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		82011846CE285FA18C37259F /* InterviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterviewView.swift; sourceTree = "<group>"; };
+		D153CFC207A05C3B86B80C0F /* PatternView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatternView.swift; sourceTree = "<group>"; };
+		5D9EC033F4CA5135BB05600F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		56548A08D3AC5B199EFF13E7 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8A9C9F1E78FE0D5FB82F530E /* SavedItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedItem.swift; sourceTree = "<group>"; };
+		B5B3809744BC3DABDBAF9148 /* RetryEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetryEngine.swift; sourceTree = "<group>"; };
+		121941CB7D9C3F8B67D83EC2 /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderService.swift; sourceTree = "<group>"; };
+		C0FF589CE35D60538D634D1F /* SavedItemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedItemsView.swift; sourceTree = "<group>"; };
+		08E9BA8EE8A776438B60C226 /* ReminderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A6800464E65A5FE1974643DC /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A131A51315705A76BC7A6D21 = {
+			isa = PBXGroup;
+			children = (
+				5C4C49E3BD2F5DA58607BEC6 /* FindMe */,
+				430C8E09BE3E5669B802E50E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5C4C49E3BD2F5DA58607BEC6 /* FindMe */ = {
+			isa = PBXGroup;
+			children = (
+				256962E26F5A5BB5884A76A8 /* FindMeApp.swift */,
+				EC5AD965690F56138019A30E /* Models */,
+				161D29CAD6155CD6A96ACBA2 /* Services */,
+				83DE9FE8F55A5979B73ECFA4 /* Views */,
+			);
+			path = FindMe;
+			sourceTree = "<group>";
+		};
+		EC5AD965690F56138019A30E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8A9C9F1E78FE0D5FB82F530E /* SavedItem.swift */,
+				6BD344BD15C459EFB915617C /* SearchRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		161D29CAD6155CD6A96ACBA2 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B5B3809744BC3DABDBAF9148 /* RetryEngine.swift */,
+				121941CB7D9C3F8B67D83EC2 /* ReminderService.swift */,
+				5025155C0DB45623BE7446DE /* RecommendationEngine.swift */,
+				A1B2C3D4E5F60718293A4B5D /* AdaptiveQuestionEngine.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		83DE9FE8F55A5979B73ECFA4 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C0FF589CE35D60538D634D1F /* SavedItemsView.swift */,
+				08E9BA8EE8A776438B60C226 /* ReminderView.swift */,
+				6C797F7AA41F570CBE77A960 /* CandidateView.swift */,
+				B349D39ECE225FC0A467CB6C /* FoundView.swift */,
+				5643AA3F02E05D1AA976BD83 /* HistoryView.swift */,
+				5BB02EFDFAC2559E840B84E0 /* HomeView.swift */,
+				82011846CE285FA18C37259F /* InterviewView.swift */,
+				D153CFC207A05C3B86B80C0F /* PatternView.swift */,
+				5D9EC033F4CA5135BB05600F /* RootView.swift */,
+				56548A08D3AC5B199EFF13E7 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		430C8E09BE3E5669B802E50E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B0269E47A7EE5B90830137EC /* FindMe.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6E7A9DE3FC6554698D0EEFCB /* FindMe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5C04CCE4C8FD5FC08D5C7215; /* Build configuration list for PBXNativeTarget "FindMe" */
+			buildPhases = (
+				A67948EE271D56FA81E6F83A /* Sources */,
+				A6800464E65A5FE1974643DC /* Frameworks */,
+				DC0E001A832B5950976F69D4 /* Resources */,
+			);
+			buildRules = ( );
+			dependencies = ( );
+			name = FindMe;
+			productName = FindMe;
+			productReference = B0269E47A7EE5B90830137EC /* FindMe.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		44063A03BFBD5D788BA05A50 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					6E7A9DE3FC6554698D0EEFCB = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = 18624E1CDF8D55469511AA1E /* Build configuration list for PBXProject */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ko;
+			hasScannedForEncodings = 0;
+			knownRegions = ( ko, en, Base, );
+			mainGroup = A131A51315705A76BC7A6D21;
+			productRefGroup = 430C8E09BE3E5669B802E50E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6E7A9DE3FC6554698D0EEFCB /* FindMe */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DC0E001A832B5950976F69D4 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A67948EE271D56FA81E6F83A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DEDC7191136E5F458FCDB839 /* FindMeApp.swift in Sources */,
+				CCFFFC7421195695A3BDA1A1 /* SearchRecord.swift in Sources */,
+				EA35A43A47125114A0FC02F7 /* RecommendationEngine.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5C /* AdaptiveQuestionEngine.swift in Sources */,
+				8939AB54EB285DC4B862065F /* CandidateView.swift in Sources */,
+				A289E06862815DDD88CF3C33 /* FoundView.swift in Sources */,
+				215E20DA6E8F570796A40D8C /* HistoryView.swift in Sources */,
+				4056297624FF50399CE4D3DE /* HomeView.swift in Sources */,
+				15DFA3D0FCC3514A85207A11 /* InterviewView.swift in Sources */,
+				3CE1176C3DD057C9B132CF48 /* PatternView.swift in Sources */,
+				BC08C227A78A5125AD8F355E /* RootView.swift in Sources */,
+				D21278BB9DF05928824D6A1F /* SettingsView.swift in Sources */,
+				B6BEB445C658313754F47FE5 /* SavedItem.swift in Sources */,
+				4B14DFD430B5490B94B215FB /* RetryEngine.swift in Sources */,
+				0B6F5506447F57A6BEEC4570 /* ReminderService.swift in Sources */,
+				A5DFD77990F5B3A29224FCE3 /* SavedItemsView.swift in Sources */,
+				31533300596FA4BE7809E5C1 /* ReminderView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3AD1D57B7DF85148B2BBCAD9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			CLANG_ANALYZER_NONNULL = YES;
+			CLANG_ENABLE_MODULES = YES;
+			CLANG_ENABLE_OBJC_ARC = YES;
+			COPY_PHASE_STRIP = NO;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			SWIFT_VERSION = 5.0;
+			DEBUG_INFORMATION_FORMAT = dwarf;
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F4AF9A5ACE73587D9431E84E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			CLANG_ANALYZER_NONNULL = YES;
+			CLANG_ENABLE_MODULES = YES;
+			CLANG_ENABLE_OBJC_ARC = YES;
+			COPY_PHASE_STRIP = NO;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			SWIFT_VERSION = 5.0;
+			DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			SWIFT_COMPILATION_MODE = wholemodule;
+			SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		9D8CE5B047E057E298FEBEDA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			DEVELOPMENT_ASSET_PATHS = "";
+			ENABLE_PREVIEWS = YES;
+			GENERATE_INFOPLIST_FILE = YES;
+			INFOPLIST_KEY_CFBundleDisplayName = FindMe;
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			MARKETING_VERSION = 2.5;
+			PRODUCT_BUNDLE_IDENTIFIER = com.example.FindMeStudent;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			SWIFT_EMIT_LOC_STRINGS = YES;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		92E697AF75BB5460AC950712 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			DEVELOPMENT_ASSET_PATHS = "";
+			ENABLE_PREVIEWS = YES;
+			GENERATE_INFOPLIST_FILE = YES;
+			INFOPLIST_KEY_CFBundleDisplayName = FindMe;
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			MARKETING_VERSION = 2.5;
+			PRODUCT_BUNDLE_IDENTIFIER = com.example.FindMeStudent;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			SWIFT_EMIT_LOC_STRINGS = YES;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		18624E1CDF8D55469511AA1E /* Build configuration list for PBXProject */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3AD1D57B7DF85148B2BBCAD9 /* Debug */,
+				F4AF9A5ACE73587D9431E84E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5C04CCE4C8FD5FC08D5C7215 /* Build configuration list for PBXNativeTarget "FindMe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D8CE5B047E057E298FEBEDA /* Debug */,
+				92E697AF75BB5460AC950712 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 44063A03BFBD5D788BA05A50 /* Project object */;
+}
